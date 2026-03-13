@@ -1,7 +1,7 @@
 # 💫 About Me:
-# Hi 👋 I'm Ashwini Waghmare<br><br>🔐 Cybersecurity Enthusiast | Linux Learner | Future SOC Analyst  <br><br>I am passionate about cybersecurity and continuously learning about **penetration testing, threat detection, networking, and digital forensics**.  <br>I enjoy solving security challenges, practicing labs, and building projects that improve my practical skills.<br><br>💻 Currently learning:<br>- Linux & System Administration<br>- Network Security<br>- Web Penetration Testing<br>- Digital Forensics<br>- Cloud Security (AWS)<br><br>🚀 Platforms I practice on:<br>- TryHackMe<br>- CTF Challenges<br>- Security Labs<br><br>🛠️ Skills<br>- Linux<br>- Networking Fundamentals<br>- Vulnerability Assessment<br>- Basic Penetration Testing<br>- Security Tools<br><br>📫 Connect with me<br>- LinkedIn: (Add your LinkedIn link)<br>- Email: (Add your email)<br><br>⚡ Goal: To become a skilled **Cybersecurity Analyst / SOC Analyst** and help organizations protect their systems.
+<h2># Hi 👋 I'm Ashwini Waghmare<br><br>🔐 Cybersecurity Enthusiast | Linux Learner | Future SOC Analyst  <br><br>I am passionate about cybersecurity and continuously learning about **penetration testing, threat detection, networking, and digital forensics**.  <br>I enjoy solving security challenges, practicing labs, and building projects that improve my practical skills.<br><br>💻 Currently learning:<br>- Linux & System Administration<br>- Network Security<br>- Web Penetration Testing<br>- Digital Forensics<br>- Cloud Security (AWS)<br><br>🚀 Platforms I practice on:<br>- TryHackMe<br>- CTF Challenges<br>- Security Labs<br><br>🛠️ Skills<br>- Linux<br>- Networking Fundamentals<br>- Vulnerability Assessment<br>- Basic Penetration Testing<br>- Security Tools<br><br>📫 Connect with me<br>- LinkedIn: (Add your LinkedIn link)<br>- Email: (Add your email)<br><br>⚡ Goal: To become a skilled **Cybersecurity Analyst / SOC Analyst** and help organizations protect their systems.</h2>
 
-
+<h2>
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashwini_8.5_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ashwini-waghmare-60979229a) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@ashwini waghmare) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashwini08052003@gmail.com) 
 
@@ -13,6 +13,6 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ashwini0805&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ashwini0805&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=ashwini0805&icon=0&color=0)](https://visitcount.itsvg.in)<h2>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
